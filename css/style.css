@@ -1,0 +1,358 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/* global css code Start */
+.container {
+  width: 1160px;
+  margin: 0 auto;
+}
+
+.row {
+  width: 100%;
+  float: left;
+}
+.col-md-6 {
+  width: 50%;
+  float: left;
+}
+.col-md-12 {
+  width: 100%;
+  float: left;
+}
+.col-md-4 {
+  width: 33.33%;
+  float: left;
+}
+.col-md-3 {
+  width: 25%;
+  float: left;
+}
+.col-md-8 {
+  width: 66.67%;
+  float: left;
+}
+
+/* global css code end */
+/* header-section css code start here */
+.header-section {
+  width: 100%;
+  float: left;
+  background: #f6f9f9;
+}
+.header-section .logo {
+  padding: 15px 0;
+}
+.header-section .nav {
+  padding: 24px 0;
+  text-align: right;
+}
+.nav ul li {
+  list-style-type: none;
+  display: inline-block;
+  margin-left: 25px;
+}
+.nav ul li a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  font-family: "lato" sans-serif;
+  text-transform: uppercase;
+  color: #000;
+  transition: 1s;
+}
+.nav ul li a:hover {
+  color: #15a4fa;
+  font-size: 16px;
+  /* background: #15a4fa; */
+  padding: 10px;
+}
+/* header-section css code End here */
+
+/* banner section css code start here */
+.banner-section {
+  width: 100%;
+  float: left;
+  background: url("../img/Banner.png") center top no-repeat;
+  background-size: cover;
+  padding: 80px 0 40px;
+}
+.banner-inner {
+  width: 100%;
+  float: left;
+  text-align: center;
+  padding: 70px 0;
+}
+.banner-inner h1 {
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 90px;
+  color: #fff;
+  text-transform: uppercase;
+  font-family: "lato", sans-serif;
+}
+.banner-inner .divider {
+  width: 40%;
+  margin: 15px auto;
+  background: #15a4fa;
+  height: 2px;
+  border: none;
+}
+.banner-inner p {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 25px;
+  line-height: 24px;
+  font-weight: 400;
+  font-family: "lato", sans-serif;
+}
+.btn-info {
+  padding: 15px 25px;
+  border: 1px solid #15a4fa;
+  font-size: 16px;
+  font-weight: 500;
+  background: transparent;
+  margin: 25px 0;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: 1s;
+}
+.btn-info:hover {
+  background: #15a4fa;
+  font-size: 18px;
+}
+.icon {
+  padding: 80px 0 0px;
+  margin-top: 90px;
+}
+/* banner section css code End here */
+/* simple-section css code stert here */
+.simple-section {
+  padding: 80px 0;
+  background: #f6f9f9;
+  width: 100%;
+  float: left;
+}
+.simple-inner {
+  text-align: center;
+}
+.simple-inner h1 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 90px;
+  color: #000;
+  font-family: "lato", sans-serif;
+}
+.simple-inner p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #999999;
+  font-family: "lato", sans-serif;
+}
+/* simple-section code stert here */
+.feature-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+}
+.feature-inner {
+  width: 100%;
+  float: left;
+  text-align: center;
+}
+.feature-inner img {
+  margin-bottom: 25px;
+}
+.feature-inner h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-family: "nato", sans-serif;
+}
+.feature-inner p {
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "nato", sans-serif;
+  color: #999999;
+  line-height: 24px;
+}
+
+/* feature section css code end here */
+
+/* portfolio-section css start here */
+.portfolio-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: #f6f9f9;
+}
+.portfolio-section .title {
+  padding-bottom: 20px;
+  text-align: center;
+}
+.portfolio-section .title h1 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: "nato", sans-serif;
+  color: #000;
+}
+.portfolio-section .title p {
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "nato", sans-serif;
+  color: #999999;
+  line-height: 24px;
+}
+.gap {
+  margin-top: 22px;
+}
+.portfolio-section .port-inner {
+  width: 100%;
+  float: left;
+  position: relative;
+}
+.portfolio-section .port-inner .port-hover {
+  background: #199ceb;
+  height: 98.5%;
+  width: 93.5%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.7;
+  display: none;
+}
+.portfolio-section .port-inner .port-hover .inner-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.portfolio-section .port-inner:hover .port-hover {
+  display: block;
+}
+
+/* portfolio-section css code end here */
+/* stay-section css code start here */
+
+.stay-section {
+  padding: 80px 0;
+  background: url("../img/Stay.png") center top no-repeat;
+  width: 100%;
+  float: left;
+  background-size: cover;
+}
+.stay-section .title {
+  padding-bottom: 20px;
+  text-align: center;
+}
+.stay-section .title h1 {
+  color: #fff;
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  font-family: "nato", sans-serif;
+}
+
+.stay-section .title p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #999999;
+  font-family: "lato", sans-serif;
+}
+.stay-section .main-form {
+  width: 60%;
+  margin: 0 auto;
+}
+.stay-section .main-form .form-group {
+  width: 100%;
+  float: left;
+  margin: 10px 0;
+}
+.stay-section .main-form .form-group .form-control {
+  width: 95%;
+  padding: 12px;
+  background: transparent;
+  border: 2px solid #999;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+}
+.stay-section .btn-primary {
+  padding: 10px 30px;
+  border: 1px solid #15a4fa;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  background: transparent;
+  margin: 25px 0;
+  display: inline-block;
+  border-radius: 3px;
+  transition: 1s;
+}
+.stay-section .btn-primary:hover {
+  color: #fff;
+  background-color: #15a4fa;
+  margin-left: 10px;
+}
+
+.text-right {
+  text-align: right;
+}
+.form-group span {
+  color: #fff;
+  margin-left: 10px;
+  font-size: 16px;
+  font-family: "lato", sans-serif;
+}
+/* stay-section css code end here */
+/* footer section css code start here */
+/* .footer-section h6 {
+  width: 100%;
+  float: left;
+  background: #f6f9f9;
+  padding: 20px;
+  color: #999999;
+} */
+
+.footer-section {
+  width: 100%;
+  float: left;
+  background: #f6f9f9;
+}
+.footer-section h6 {
+  color: #999;
+  margin: 15px;
+}
+.footer-section .social-icon {
+  text-align: right;
+}
+.footer-section ul {
+  margin: 10px;
+}
+.footer-section ul li {
+  list-style-type: none;
+  display: inline-block;
+  margin-left: 1px;
+}
+.footer-section ul li a {
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  /* text-transform: uppercase; */
+  color: #199ceb;
+  transition: 1s;
+}
+.footer-section ul li a:hover {
+  color: #15a4fa;
+  font-size: 26px;
+  /* background: #15a4fa; */
+  padding: 2px;
+}
+/* footer section css code end here */
